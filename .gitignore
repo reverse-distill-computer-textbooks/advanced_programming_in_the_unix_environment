@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+target/
+.venv/
+
+# Rocq build products
+*.vo
+*.vos
+*.vok
+*.glob
+.*.aux

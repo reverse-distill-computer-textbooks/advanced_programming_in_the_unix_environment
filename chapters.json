@@ -1,0 +1,78 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. UNIX standardization and implementations",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. File I/O",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Files and directories",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Standard I/O library",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. System data files and information",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. The environment of a UNIX process",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Process control",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Process relationships",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. Signals",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. Terminal I/O",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Advanced I/O",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. Daemon processes",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. Interprocess communication",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. Advanced interprocess communication",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. A database library",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. Communicating with a PostScript printer",
+    "file": "chapters/ch-17.md"
+  },
+  {
+    "title": "18. A modem dialer",
+    "file": "chapters/ch-18.md"
+  },
+  {
+    "title": "19. Pseudo terminals",
+    "file": "chapters/ch-19.md"
+  }
+]
